@@ -723,3 +723,10 @@ html,body{overflow-x:clip}
 .entry .sense{margin-top:18px;font-size:clamp(28px,2.6vw,40px);font-weight:700;line-height:1.1}
 @media (max-width:820px){.meaning{grid-column:1/-1}}
 @media (min-width:821px){.hero+.sband+.dict,.dict{padding-top:calc(min(18vw,260px) + 48px)}}
+.dict .manifest{font-size:clamp(28px,2.9vw,46px);line-height:1.16;font-weight:600;letter-spacing:-.022em;color:var(--ink);text-wrap:balance}
+.manifest mark{color:inherit;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%)}
+.manifest .hp{--hl:rgba(214,51,108,.38)}.manifest .hr{--hl:rgba(207,31,46,.3)}.manifest .hg{--hl:rgba(27,117,67,.3)}.manifest .hy{--hl:rgba(227,167,47,.55)}
+.manifest .where{display:block;margin-top:18px;font-family:Archivo;font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:.78em;letter-spacing:.01em;color:var(--pink-d)}
+@media (max-width:820px){.dict .manifest{font-size:clamp(25px,7.2vw,34px)}}
+.manifest mark{background:linear-gradient(transparent 50%,var(--hl) 50%,var(--hl) 94%,transparent 94%)}
+.manifest .hp{--hl:rgba(214,51,108,.45)}.manifest .hr{--hl:rgba(207,31,46,.35)}.manifest .hg{--hl:rgba(27,117,67,.35)}.manifest .hy{--hl:rgba(227,167,47,.6)}
