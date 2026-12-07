@@ -624,3 +624,10 @@ html,body{overflow-x:clip}
 .dark .head{border:0}
 @media (max-width:820px){.ways>*{padding-left:0!important}}
 .net span:nth-last-child(2){border-bottom:0!important}
+
+.brand img{height:46px;width:auto}
+.znak{display:block;height:auto;width:64px;margin-bottom:6px}
+.znak-sm{display:block;width:28px;height:auto;margin-bottom:10px}
+.foot img{height:60px}
+@media (max-width:820px){.brand img{height:40px}}
+.brand img{height:54px}@media (max-width:820px){.brand img{height:44px}}
