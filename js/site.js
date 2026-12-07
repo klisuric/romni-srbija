@@ -75,12 +75,3 @@
     const body=`${d.get('poruka')}\n\n${d.get('ime')}\n${d.get('email')}`;
     location.href=`mailto:romnisrbija@gmail.com?subject=${encodeURIComponent('[Sajt] '+d.get('tema'))}&body=${encodeURIComponent(body)}`})}
 })();
-/* floating hearts in the closer */
-(()=>{const box=document.getElementById('hearts');if(!box||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-const C=['#e3a72f','#d6336c','#cf1f2e','#f4f1ea','#ff8fb6','#3f7be0'];let on=false,t=null;
-const make=(pre)=>{const h=box.clientHeight;const d=document.createElement('i');d.className='ht';const s=18+Math.random()*30;
-d.style.cssText=`left:${Math.random()*96}%;bottom:${25+Math.random()*30}%;--s:${s}px;--t:${5+Math.random()*4}s;--h:${h*.45+Math.random()*h*.25}px`;if(pre===true)d.style.animationDelay=(-Math.random()*4)+'s';
-d.innerHTML=`<svg viewBox="-24 -8 48 48"><path d="M0 8C-6-6-24-2-22 12-20 24 0 34 0 38 0 34 20 24 22 12 24-2 6-6 0 8Z" fill="${C[Math.floor(Math.random()*C.length)]}"/></svg>`;
-d.querySelector('svg').style.animationDelay=(-Math.random()*2.6)+'s';box.appendChild(d);d.addEventListener('animationend',e=>{if(e.target===d)d.remove()})};
-new IntersectionObserver(([e])=>{on=e.isIntersecting;clearInterval(t);if(on){for(let i=0;i<14;i++)make(true);t=setInterval(()=>make(),420)}}).observe(box.parentElement);
-box.parentElement.addEventListener('click',e=>{if(e.target.closest('a'))return;for(let i=0;i<5;i++)setTimeout(make,i*80)})})();
