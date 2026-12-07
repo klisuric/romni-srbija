@@ -641,3 +641,8 @@ html,body{overflow-x:clip}
 .bc .cap img.znak-sm{width:28px!important;height:auto!important;transform:none!important}
 .story-photos{grid-auto-rows:clamp(260px,30vw,460px)}.story-photos figure{aspect-ratio:auto;height:100%}
 @media (max-width:820px){.story-photos{grid-auto-rows:62vw}}
+@media (max-width:820px){
+  .hero .wheel{width:44vw;right:-9vw;left:auto;bottom:auto;top:calc(72px + 62svh - 22vw)}
+  .hero .copy{position:relative;z-index:2}
+  .hero h1{max-width:60vw}
+}
