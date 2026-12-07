@@ -19,9 +19,9 @@
 ROWNI (Roma Women Network Italy), Romni Onlus, Asociación Gitanas Feministas por la Diversidad, Kancelarija za inkluziju Roma AP Vojvodine, Kulturni centar Roma Pirot, Erasmus+.
 
 ## Stranice
-- [Početna](https://www.romnisrbija.org/): ko smo i šta radimo ukratko
-- [O nama](https://www.romnisrbija.org/o-nama): vrednosti, mreža i partneri
-- [Šta radimo](https://www.romnisrbija.org/sta-radimo): četiri programa udruženja
-- [Galerija](https://www.romnisrbija.org/galerija): fotografije iz zajednice i sa aktivnosti
-- [Vesti](https://www.romnisrbija.org/vesti): događaji, sporazumi i radionice
-- [Kontakt](https://www.romnisrbija.org/kontakt): email, telefon, adresa i forma
+- [Početna](https://www.romnjisrbija.org/): ko smo i šta radimo ukratko
+- [O nama](https://www.romnjisrbija.org/o-nama): vrednosti, mreža i partneri
+- [Šta radimo](https://www.romnjisrbija.org/sta-radimo): četiri programa udruženja
+- [Galerija](https://www.romnjisrbija.org/galerija): fotografije iz zajednice i sa aktivnosti
+- [Vesti](https://www.romnjisrbija.org/vesti): događaji, sporazumi i radionice
+- [Kontakt](https://www.romnjisrbija.org/kontakt): email, telefon, adresa i forma
