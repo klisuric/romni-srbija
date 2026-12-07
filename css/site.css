@@ -661,3 +661,20 @@ html,body{overflow-x:clip}
   .hero .wheel{width:54vw;max-width:none;inset:auto;left:-3vw;bottom:-27vw;top:auto;right:auto;z-index:3}
 }
 @media (max-width:820px){.hero .photo{aspect-ratio:1/1}}
+@media (max-width:820px){
+  .hero .copy{padding:26px var(--pad) 30px}
+  .hero h1{font-size:clamp(56px,16vw,92px);line-height:.98}
+  .hero h1 .ln{padding-bottom:.02em}
+  .hero .sub{margin:18px 0 22px}
+  .hero .photo{margin-left:var(--pad);margin-right:0;aspect-ratio:5/4}
+  .hero .wheel{width:46vw;left:auto;right:-8vw;top:auto;bottom:auto;margin-top:0;position:absolute}
+}
+@media (max-width:820px){
+  .hero .wheel{width:58vw;right:-16vw;bottom:-20vw;left:auto;top:auto}
+}
+@media (max-width:820px){
+  .hero{overflow:visible;z-index:3}
+  .hero .wheel{width:50vw;right:-9vw;bottom:-17vw;z-index:5}
+  .hero+.sband.edge+.dict{padding-top:clamp(90px,26vw,140px)}
+}
+@media (max-width:820px){.hero+.sband.edge+.dict{padding-top:64px}}
