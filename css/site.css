@@ -646,3 +646,13 @@ html,body{overflow-x:clip}
   .hero .copy{position:relative;z-index:2}
   .hero h1{max-width:60vw}
 }
+@media (max-width:820px){
+  .hero{position:relative}
+  .hero .photo{position:relative}
+  .hero .wheel{width:38vw;max-width:200px;right:16px;left:auto;bottom:auto;top:calc(72px + 62svh - min(38vw,200px) - 16px)}
+  .hero .copy{padding-top:28px}
+}
+@media (max-width:820px){
+  .hero .photo{height:48svh}
+  .hero .wheel{top:calc(72px + 48svh - min(38vw,200px) - 16px)}
+}
