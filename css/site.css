@@ -644,3 +644,11 @@ html,body{overflow-x:clip}
   .hero .wheel{width:min(54vw,300px);max-width:none;right:auto;left:auto;inset-inline-end:-10vw;top:calc(72px + 48svh - min(27vw,150px))}
   .hero .copy{padding-top:calc(min(27vw,150px) + 14px)}
 }
+@media (max-width:820px){
+  .people{gap:28px}
+  .people .portrait{width:62%;max-width:260px;padding:0 0 16px 16px;justify-self:start}
+  .people .portrait img{aspect-ratio:4/5;object-position:50% 15%}
+  .people .portrait .corner{display:none}
+  .people h2{font-size:clamp(40px,12vw,64px)}
+}
+.people .portrait img{height:auto}
